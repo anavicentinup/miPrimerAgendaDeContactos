@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mi agenda de Contactos</title>
+    <link rel="stylesheet" href="./src/style/main.css">
+</head>
+<body>
+    <div class="welcome">
+        <h1>Bienvenido!! Aqui esta tu agenda personal </h1>
+        <h3>Agrega tu primer contacto</h3>
+        <button class="btn-start">Comencemos</button>
+    </div>
+    <div class="container">
+        <h1>Agenda de Contactos</h1>
+        <form >
+            <input type="text" id="name" placeholder="Cual es tu nombre?" autocomplete="off" required>
+            <input type="email" id="email"placeholder="Cual es tu e-mail?" autocomplete="off" required>
+            <input type="hidden" id="contactId">
+            <button id="btn-cancel" type="button">Cancelar</button>
+            <button>Guardar</button>
+        
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nombre</th>
+                    <th>Email</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                
+            </tbody>
+        </table>
+        <button id="clear-contacts" >limpiar Contactos</button> 
+    </div>
+  <script src="./src/app/main.js"></script>  
+
+
+</body>
+</html>
